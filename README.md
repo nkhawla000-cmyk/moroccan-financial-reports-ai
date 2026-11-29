@@ -60,6 +60,19 @@ Les montants utilisés sont surlignés directement sur la page du rapport (TGCC,
 
 ![Compte de produits et charges consolidé de TGCC, montants surlignés](docs/images/preuve_tgcc_cpc.png)
 
+### Exemple : l'assistant
+
+Question posée sur SGTM. La réponse est rédigée par Llama 3.2 3B en local et les passages sont
+retrouvés par embeddings (bge-m3) dans Chroma. Les montants viennent de l'extraction, avec leur
+page ; l'explication vient du passage cité [P1], affiché à droite.
+
+![Réponse de l'assistant sur SGTM, avec le chiffre surligné dans le compte de résultat et le passage cité](docs/images/assistant_sgtm.png)
+
+La vérification contrôle les chiffres et les citations, pas le sens des phrases : ici, le modèle
+rattache la « gestion maîtrisée des coûts » à la hausse du chiffre d'affaires, alors que le
+rapport la cite pour expliquer la rentabilité. C'est pour cela que chaque explication est
+affichée à côté de son passage.
+
 ## Comment ça marche
 
 ```mermaid
@@ -128,6 +141,8 @@ flowchart LR
 - La recherche TF-IDF (mode sans modèle) remonte parfois des passages peu utiles. Avec Ollama,
   la recherche se fait par embeddings multilingues (bge-m3) ; comparer les deux recherches sur
   un jeu de questions annotées reste à faire.
+- La vérification porte sur les chiffres et les citations, pas sur le sens des explications
+  (voir l'exemple SGTM). Prochaine étape : évaluer les réponses sur des questions annotées.
 - Outil de démonstration : il aide à lire les rapports, ce n'est pas un conseil en investissement.
 
 ## Lancer le projet
