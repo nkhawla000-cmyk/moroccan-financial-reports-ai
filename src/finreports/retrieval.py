@@ -13,8 +13,13 @@ exercice : on ne mélange jamais les rapports.
 
 from __future__ import annotations
 
+import hashlib
+import json
+import shutil
+import time
 import unicodedata
 from dataclasses import dataclass
+from pathlib import Path
 
 from .documents import Passage
 
@@ -57,31 +62,86 @@ class EmbeddingRetriever:
     """Recherche sémantique : embeddings + base vectorielle Chroma (filtre par métadonnées).
 
     La base est enregistrée dans `persist_dir` : les passages ne sont transformés
-    en vecteurs qu'une seule fois (supprimer le dossier pour reconstruire)."""
+    en vecteurs qu'une seule fois. Les vecteurs sont créés par petits lots (un
+    modèle local sur CPU supporte mal 1 000 textes d'un coup) et un fichier
+    témoin n'est écrit qu'à la fin : une base incomplète (construction
+    interrompue) ou construite avec d'autres passages est reconstruite."""
 
-    def __init__(self, passages: list[Passage], embeddings, persist_dir: str | None = None):
+    COLLECTION = "passages"
+    MARKER = "index_complet.json"
+
+    def __init__(self, passages: list[Passage], embeddings, persist_dir: str | None = None,
+                 batch_size: int = 16, progress=print):
         try:
             from langchain_chroma import Chroma
         except ImportError:
             from langchain_community.vectorstores import Chroma
+
+        model = getattr(embeddings, "model", None) or getattr(embeddings, "model_id", None) or ""
+        signature = {"modele": str(model), "passages": len(passages),
+                     "empreinte": _fingerprint(passages)}
+        folder = Path(persist_dir) if persist_dir else None
+        marker = folder / self.MARKER if folder else None
+
+        def open_store():
+            return Chroma(collection_name=self.COLLECTION, embedding_function=embeddings,
+                          persist_directory=persist_dir,
+                          collection_metadata={"hnsw:space": "cosine"})
+
+        if marker is not None and marker.exists() and _read_json(marker) == signature:
+            self.store = open_store()
+            return
+        if folder is not None and folder.exists():
+            shutil.rmtree(folder)          # base incomplète ou obsolète : on repart de zéro
+        self.store = open_store()
+        self._add_in_batches(passages, batch_size, progress)
+        if marker is not None:
+            folder.mkdir(parents=True, exist_ok=True)
+            marker.write_text(json.dumps(signature, ensure_ascii=False), encoding="utf-8")
+
+    def _add_in_batches(self, passages: list[Passage], batch_size: int, progress) -> None:
         from langchain_core.documents import Document
 
-        from pathlib import Path
-
-        if persist_dir and Path(persist_dir).exists() and any(Path(persist_dir).iterdir()):
-            self.store = Chroma(persist_directory=persist_dir, embedding_function=embeddings)
-            return
-        documents = [Document(page_content=p.text, metadata={
-            "company": p.company, "fiscal_year": p.fiscal_year, "source_file": p.source_file,
-            "page": p.page, "half": p.half}) for p in passages]
-        self.store = Chroma.from_documents(documents, embeddings, persist_directory=persist_dir)
+        total = len(passages)
+        progress(f"Création des vecteurs : {total} passages (une seule fois, quelques minutes)…")
+        for start in range(0, total, batch_size):
+            batch = passages[start:start + batch_size]
+            documents = [Document(page_content=p.text, metadata={
+                "company": p.company, "fiscal_year": p.fiscal_year, "source_file": p.source_file,
+                "page": p.page, "half": p.half}) for p in batch]
+            ids = [f"p{start + i}" for i in range(len(batch))]
+            for attempt in (1, 2):
+                try:
+                    self.store.add_documents(documents, ids=ids)
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(5)          # laisse au serveur local le temps de redémarrer
+            done = start + len(batch)
+            if done == total or (done // batch_size) % 10 == 0:
+                progress(f"  {done}/{total} passages")
 
     def search(self, query: str, company: str, fiscal_year: int, k: int = 4) -> list[Hit]:
-        results = self.store.similarity_search_with_relevance_scores(
+        results = self.store.similarity_search_with_score(
             query, k=k, filter={"$and": [{"company": company}, {"fiscal_year": fiscal_year}]})
         hits = []
-        for doc, score in results:
+        for doc, distance in results:
             m = doc.metadata
             hits.append(Hit(Passage(m["company"], m["fiscal_year"], m["source_file"], m["page"],
-                                    m["half"], doc.page_content), float(score)))
+                                    m["half"], doc.page_content), 1.0 - float(distance)))
         return hits
+
+
+def _fingerprint(passages: list[Passage]) -> str:
+    digest = hashlib.sha256()
+    for p in passages:
+        digest.update(f"{p.company}|{p.fiscal_year}|{p.page}|{p.half}|{p.text}\n".encode("utf-8"))
+    return digest.hexdigest()[:16]
+
+
+def _read_json(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None

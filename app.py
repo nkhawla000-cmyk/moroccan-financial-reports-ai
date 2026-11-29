@@ -33,7 +33,9 @@ METHOD = """### Comment ça marche
 3. **Évaluation** : comparaison avec des valeurs relevées à la main, par méthode (règles / LLM).
 4. **Assistant (RAG)** : recherche des passages dans le seul rapport de la société choisie,
    rédaction par le LLM avec des identifiants de faits (ex. `{CA_TGCC_2025}`) que le code
-   remplace par les montants vérifiés ; une réponse contenant un chiffre écrit à la main est refusée.
+   remplace par les montants vérifiés. Le LLM ne voit aucune valeur (seulement le sens des
+   évolutions, et des passages dont les nombres sont masqués) ; une réponse contenant un
+   chiffre écrit à la main est refusée.
 
 Limites : 3 rapports, carte des pages des états financiers faite à la main, normes marocaines (CNC).
 Outil de démonstration, pas un conseil en investissement."""

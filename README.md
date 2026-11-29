@@ -95,8 +95,10 @@ flowchart LR
 5. **Évaluation.** Comparaison avec un jeu de référence vérifié à la main, à 0,1 % près,
    publiée séparément par méthode (règles / LLM) et par étape (automatique / après revue).
 6. **Assistant RAG.** Les passages sont recherchés **uniquement** dans le rapport de la société
-   demandée. Le LLM écrit les montants sous forme d'identifiants (`{CA_TGCC_2025}`), que le code
-   remplace par les valeurs vérifiées. Une réponse qui contient un chiffre écrit à la main,
+   demandée. Le LLM ne voit aucune valeur : il reçoit l'identifiant de chaque fait, son libellé
+   et le sens de son évolution calculé en Python (en hausse, en baisse), et les nombres des
+   passages sont masqués. Il écrit les montants sous forme d'identifiants (`{CA_TGCC_2025}`),
+   que le code remplace par les valeurs vérifiées. Une réponse qui contient un chiffre écrit à la main,
    un identifiant inconnu ou un passage inexistant est refusée ; après un second refus, on
    utilise un texte fixe. Sans LLM configuré, l'application fonctionne aussi.
 
@@ -123,8 +125,9 @@ flowchart LR
   des états de synthèse différents et ne sont pas couvertes.
 - Le LLM testé est petit (3 milliards de paramètres, sur processeur) : il se trompe encore sur
   2 valeurs. Un modèle plus grand (Llama 3.1 8B, Granite sur watsonx) reste à mesurer.
-- La recherche TF-IDF (mode sans modèle) remonte parfois des passages peu utiles ; les
-  embeddings multilingues donnent de meilleurs passages.
+- La recherche TF-IDF (mode sans modèle) remonte parfois des passages peu utiles. Avec Ollama,
+  la recherche se fait par embeddings multilingues (bge-m3) ; comparer les deux recherches sur
+  un jeu de questions annotées reste à faire.
 - Outil de démonstration : il aide à lire les rapports, ce n'est pas un conseil en investissement.
 
 ## Lancer le projet
@@ -135,7 +138,7 @@ source .venv/bin/activate                 # Windows : .venv\Scripts\activate
 pip install -r requirements.txt && pip install -e .
 # Télécharger les 3 rapports dans data/raw/ (voir data/raw/README.md)
 
-python -m pytest                          # 49 tests
+python -m pytest                          # 56 tests
 python -m finreports.cli extract          # extraction + contrôles
 python -m finreports.cli evaluate         # évaluation
 python -m finreports.cli index            # passages pour le RAG
@@ -153,6 +156,10 @@ python -m finreports.cli review           # liste les valeurs en erreur, appliqu
 python -m finreports.cli evaluate         # règles vs LLM, avant et après revue
 python app.py                             # interface sur http://127.0.0.1:7860
 ```
+
+Au premier lancement avec des embeddings, `app.py` crée les vecteurs des passages par petits
+lots (quelques minutes sur processeur) et les enregistre dans `data/processed/chroma/`. Les
+lancements suivants les réutilisent ; une base incomplète est reconstruite automatiquement.
 
 Sur un Mac Intel, si `pip` échoue en compilant `cryptography`, ajouter `--only-binary=cryptography`
 aux commandes `pip install` : pip prend alors la dernière version disponible déjà compilée.
