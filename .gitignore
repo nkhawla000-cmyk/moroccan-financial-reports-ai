@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+*.egg-info/
+build/
+
+# Rapports PDF : à télécharger sur le site de l'AMMC (voir data/raw/README.md)
+data/raw/*.pdf
+
+# Fichiers régénérés par les commandes du projet
+data/processed/*.db
+data/processed/passages.jsonl
+data/processed/chroma/

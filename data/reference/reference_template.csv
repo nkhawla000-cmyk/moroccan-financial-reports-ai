@@ -1,0 +1,2 @@
+company,fiscal_year,indicator,value_mad,source_file,page,verified_by,comment
+SGTM,2025,CA,,sgtm_rapport_annuel_2025.pdf,,,Exemple : laisser verified_by vide tant que la valeur n'a pas été vérifiée dans le PDF

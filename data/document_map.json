@@ -1,0 +1,42 @@
+{
+  "_comment": "Carte des états financiers consolidés dans chaque rapport : page (numérotation du PDF, 1 = première page) et zone de la page (coordonnées en points, page de 1190 x 842). Version 1 : cette carte est saisie à la main (5 lignes par rapport) ; l'extraction des chiffres, elle, est automatique.",
+  "reports": [
+    {
+      "company": "SGTM",
+      "file": "sgtm_rfa_2025.pdf",
+      "fiscal_year": 2025,
+      "scope": "consolide",
+      "accounting_standard": "Normes marocaines (méthodologie CNC, avis n° 5)",
+      "regions": [
+        {"statement": "bilan", "side": "actif", "page": 87, "x_range": [0, 600]},
+        {"statement": "bilan", "side": "passif", "page": 87, "x_range": [600, 1191]},
+        {"statement": "compte_de_resultat", "page": 88, "x_range": [0, 600], "y_range": [90, 515]}
+      ]
+    },
+    {
+      "company": "TGCC",
+      "file": "tgcc_rfa_2025.pdf",
+      "fiscal_year": 2025,
+      "scope": "consolide",
+      "accounting_standard": "Normes marocaines (méthodologie CNC, avis n° 5)",
+      "regions": [
+        {"statement": "bilan", "side": "actif", "page": 96, "x_range": [0, 600], "y_range": [130, 440]},
+        {"statement": "bilan", "side": "passif", "page": 96, "x_range": [0, 600], "y_range": [440, 842]},
+        {"statement": "compte_de_resultat", "page": 96, "x_range": [600, 1191], "y_range": [130, 842]}
+      ]
+    },
+    {
+      "company": "Jet Contractors",
+      "file": "jet_contractors_rfa_2025.pdf",
+      "fiscal_year": 2025,
+      "scope": "consolide",
+      "accounting_standard": "Normes marocaines (méthodologie CNC, avis n° 5)",
+      "regions": [
+        {"statement": "bilan", "side": "actif", "page": 60, "x_range": [600, 1191]},
+        {"statement": "bilan", "side": "passif", "page": 61, "x_range": [0, 600]},
+        {"statement": "compte_de_resultat", "page": 61, "x_range": [600, 1191]},
+        {"statement": "compte_de_resultat", "page": 62, "x_range": [0, 600]}
+      ]
+    }
+  ]
+}

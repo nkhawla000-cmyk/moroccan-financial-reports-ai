@@ -1,0 +1,17 @@
+niveau,code,message,fact_ids
+alerte,unite_deduite,"CA_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",CA_JET_CONTRACTORS_2025
+alerte,unite_deduite,"CA_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",CA_JET_CONTRACTORS_2024
+alerte,unite_deduite,"REX_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",REX_JET_CONTRACTORS_2025
+alerte,unite_deduite,"REX_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",REX_JET_CONTRACTORS_2024
+alerte,unite_deduite,"RN_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",RN_JET_CONTRACTORS_2025
+alerte,unite_deduite,"RN_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",RN_JET_CONTRACTORS_2024
+alerte,unite_deduite,"CP_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",CP_JET_CONTRACTORS_2025
+alerte,unite_deduite,"CP_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",CP_JET_CONTRACTORS_2024
+alerte,unite_deduite,"TRESO_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TRESO_JET_CONTRACTORS_2025
+alerte,unite_deduite,"TRESO_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TRESO_JET_CONTRACTORS_2024
+alerte,unite_deduite,"TOTAL_ACTIF_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TOTAL_ACTIF_JET_CONTRACTORS_2025
+alerte,unite_deduite,"TOTAL_ACTIF_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TOTAL_ACTIF_JET_CONTRACTORS_2024
+alerte,unite_deduite,"TOTAL_PASSIF_JET_CONTRACTORS_2025 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TOTAL_PASSIF_JET_CONTRACTORS_2025
+alerte,unite_deduite,"TOTAL_PASSIF_JET_CONTRACTORS_2024 : aucune unité écrite dans le tableau, unité déduite (dirhams (déduit : aucune unité écrite, montants avec centimes)). À confirmer.",TOTAL_PASSIF_JET_CONTRACTORS_2024
+alerte,variation_forte,"CA de TGCC : +57,1 % entre 2024 et 2025. Possible (acquisition, cession...) mais à vérifier.",CA_TGCC_2024 CA_TGCC_2025
+alerte,variation_forte,"CP de TGCC : +176,3 % entre 2024 et 2025. Possible (acquisition, cession...) mais à vérifier.",CP_TGCC_2024 CP_TGCC_2025

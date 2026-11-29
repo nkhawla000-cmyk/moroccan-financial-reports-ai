@@ -1,0 +1,8 @@
+# Partie IA : interface Gradio, LLM (Ollama ou IBM watsonx), embeddings + Chroma
+-r requirements.txt
+gradio>=4.44
+langchain-core>=0.3
+langchain-chroma>=0.1
+chromadb>=0.5
+langchain-ollama>=0.2
+langchain-ibm>=0.3

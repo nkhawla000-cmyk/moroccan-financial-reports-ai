@@ -1,0 +1,7 @@
+# Extraction, contrôles, évaluation, recherche TF-IDF (aucun modèle nécessaire)
+pdfplumber>=0.11
+pydantic>=2.6
+pandas>=2.0
+scikit-learn>=1.3
+requests>=2.31
+pytest>=8

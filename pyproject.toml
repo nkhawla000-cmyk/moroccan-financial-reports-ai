@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finreports"
+version = "0.1.0"
+description = "Analyse financière des sociétés cotées marocaines par IA : extraction des rapports annuels AMMC, contrôles qualité, évaluation et assistant RAG sourcé."
+requires-python = ">=3.10"
+dependencies = [
+    "pdfplumber>=0.11",
+    "pydantic>=2.6",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+ai = ["gradio>=4.44", "langchain-core>=0.3", "langchain-chroma>=0.1", "chromadb>=0.5",
+      "langchain-ollama>=0.2", "langchain-ibm>=0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

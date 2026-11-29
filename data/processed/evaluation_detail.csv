@@ -1,0 +1,169 @@
+company,fiscal_year,indicator,reference_value,extracted_value,relative_error,outcome,methode,etape,raw_label,page
+SGTM,2025,CA,15165454000.0,15165454000.0,0.0,correcte,llm,apres_revue,Chiffre d'affaires,88
+SGTM,2024,CA,11098839000.0,11098839000.0,0.0,correcte,llm,apres_revue,Chiffre d'affaires,88
+SGTM,2025,REX,1951593000.0,1951593000.0,0.0,correcte,llm,apres_revue,Résultat d'exploitation,88
+SGTM,2024,REX,1411168000.0,1411168000.0,0.0,correcte,llm,apres_revue,Résultat d'exploitation,88
+SGTM,2025,RN,1341942000.0,1341942000.0,0.0,correcte,llm,apres_revue,174 Résultat net de l'ensemble consolidé,88
+SGTM,2024,RN,589658000.0,589658000.0,0.0,correcte,llm,apres_revue,174 Résultat net de l'ensemble consolidé,88
+SGTM,2025,CP,3550399000.0,3550399000.0,0.0,correcte,llm,apres_revue,Capitaux propres de l'ensemble consolidé,87
+SGTM,2024,CP,2617864000.0,2617864000.0,0.0,correcte,llm,apres_revue,Capitaux propres de l'ensemble consolidé,87
+SGTM,2025,TRESO,1898533000.0,1898533000.0,0.0,correcte,llm,apres_revue,Trésorerie - actif,87
+SGTM,2024,TRESO,809577000.0,809577000.0,0.0,correcte,llm,apres_revue,Trésorerie - actif,87
+SGTM,2025,TOTAL_ACTIF,16660408000.0,16660408000.0,0.0,correcte,llm,apres_revue,TOTAL ACTIF,87
+SGTM,2024,TOTAL_ACTIF,12447590000.0,12447590000.0,0.0,correcte,llm,apres_revue,TOTAL ACTIF,87
+SGTM,2025,TOTAL_PASSIF,16660408000.0,16660408000.0,0.0,correcte,llm,apres_revue,TOTAL PASSIF,87
+SGTM,2024,TOTAL_PASSIF,12447590000.0,12447590000.0,0.0,correcte,llm,apres_revue,TOTAL PASSIF,87
+TGCC,2025,CA,11931188000.0,11931188000.0,0.0,correcte,llm,apres_revue,Chiffre d'affaires,96
+TGCC,2024,CA,7596821000.0,7596821000.0,0.0,correcte,llm,apres_revue,Chiffre d'affaires,96
+TGCC,2025,REX,2259291000.0,2259291000.0,0.0,correcte,llm,apres_revue,RÉSULTAT OPERATIONNEL,96
+TGCC,2024,REX,913484000.0,913484000.0,0.0,correcte,llm,apres_revue,RÉSULTAT OPERATIONNEL,96
+TGCC,2025,RN,1161165000.0,1161165000.0,0.0,correcte,llm,apres_revue,Résultat Net,96
+TGCC,2024,RN,527281000.0,527281000.0,0.0,correcte,llm,apres_revue,Résultat Net,96
+TGCC,2025,CP,4883671000.0,4883671000.0,0.0,correcte,llm,apres_revue,TOTAL CAPITAUX PROPRES,96
+TGCC,2024,CP,1767552000.0,1767552000.0,0.0,correcte,llm,apres_revue,TOTAL CAPITAUX PROPRES,96
+TGCC,2025,TRESO,1925788000.0,1925788000.0,0.0,correcte,llm,apres_revue,TRÉSORERIE,96
+TGCC,2024,TRESO,621723000.0,621723000.0,0.0,correcte,llm,apres_revue,TRÉSORERIE,96
+TGCC,2025,TOTAL_ACTIF,15670237000.0,15670237000.0,0.0,correcte,llm,apres_revue,TOTAL ACTIF,96
+TGCC,2024,TOTAL_ACTIF,8653740000.0,8653740000.0,0.0,correcte,llm,apres_revue,TOTAL ACTIF,96
+TGCC,2025,TOTAL_PASSIF,15670237000.0,15670237000.0,0.0,correcte,llm,apres_revue,TOTAL PASSIF,96
+TGCC,2024,TOTAL_PASSIF,8653740000.0,8653740000.0,0.0,correcte,llm,apres_revue,TOTAL PASSIF,96
+Jet Contractors,2025,CA,3648773527.48,3648773527.48,0.0,correcte,llm,apres_revue,* Chiffres d'Affaires,61
+Jet Contractors,2024,CA,3117729584.6,3117729584.6,0.0,correcte,llm,apres_revue,* Chiffres d'Affaires,61
+Jet Contractors,2025,REX,435275252.15,435275252.15,0.0,correcte,llm,apres_revue,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2024,REX,301288423.96,301288423.96,0.0,correcte,llm,apres_revue,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2025,RN,224734728.04,224734728.04,0.0,correcte,llm,apres_revue,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2024,RN,133057746.77,133057746.77,0.0,correcte,llm,apres_revue,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2025,CP,1355341435.94,1355341435.94,0.0,correcte,llm,apres_revue,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2024,CP,1178918998.23,1178918998.23,0.0,correcte,llm,apres_revue,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2025,TRESO,567085386.59,567085386.59,0.0,correcte,llm,apres_revue,O TRESORERIE - ACTIF,60
+Jet Contractors,2024,TRESO,109541619.63,109541619.63,0.0,correcte,llm,apres_revue,O TRESORERIE - ACTIF,60
+Jet Contractors,2025,TOTAL_ACTIF,6007755866.9,6007755866.9,0.0,correcte,llm,apres_revue,(revue) ligne TOTAL GENERAL du bilan actif,60
+Jet Contractors,2024,TOTAL_ACTIF,4224142512.74,4224142512.74,0.0,correcte,llm,apres_revue,(revue) ligne TOTAL GENERAL du bilan actif,60
+Jet Contractors,2025,TOTAL_PASSIF,6007755866.9,6007755866.9,0.0,correcte,llm,apres_revue,TOTAL GENRAL ( I + II + III ):,61
+Jet Contractors,2024,TOTAL_PASSIF,4224142512.74,4224142512.74,0.0,correcte,llm,apres_revue,TOTAL GENRAL ( I + II + III ):,61
+SGTM,2025,CA,15165454000.0,15165454000.0,0.0,correcte,llm,automatique,Chiffre d'affaires,88
+SGTM,2024,CA,11098839000.0,11098839000.0,0.0,correcte,llm,automatique,Chiffre d'affaires,88
+SGTM,2025,REX,1951593000.0,1951593000.0,0.0,correcte,llm,automatique,Résultat d'exploitation,88
+SGTM,2024,REX,1411168000.0,1411168000.0,0.0,correcte,llm,automatique,Résultat d'exploitation,88
+SGTM,2025,RN,1341942000.0,1341942000.0,0.0,correcte,llm,automatique,174 Résultat net de l'ensemble consolidé,88
+SGTM,2024,RN,589658000.0,589658000.0,0.0,correcte,llm,automatique,174 Résultat net de l'ensemble consolidé,88
+SGTM,2025,CP,3550399000.0,3550399000.0,0.0,correcte,llm,automatique,Capitaux propres de l'ensemble consolidé,87
+SGTM,2024,CP,2617864000.0,2617864000.0,0.0,correcte,llm,automatique,Capitaux propres de l'ensemble consolidé,87
+SGTM,2025,TRESO,1898533000.0,1898533000.0,0.0,correcte,llm,automatique,Trésorerie - actif,87
+SGTM,2024,TRESO,809577000.0,809577000.0,0.0,correcte,llm,automatique,Trésorerie - actif,87
+SGTM,2025,TOTAL_ACTIF,16660408000.0,16660408000.0,0.0,correcte,llm,automatique,TOTAL ACTIF,87
+SGTM,2024,TOTAL_ACTIF,12447590000.0,12447590000.0,0.0,correcte,llm,automatique,TOTAL ACTIF,87
+SGTM,2025,TOTAL_PASSIF,16660408000.0,16660408000.0,0.0,correcte,llm,automatique,TOTAL PASSIF,87
+SGTM,2024,TOTAL_PASSIF,12447590000.0,12447590000.0,0.0,correcte,llm,automatique,TOTAL PASSIF,87
+TGCC,2025,CA,11931188000.0,11931188000.0,0.0,correcte,llm,automatique,Chiffre d'affaires,96
+TGCC,2024,CA,7596821000.0,7596821000.0,0.0,correcte,llm,automatique,Chiffre d'affaires,96
+TGCC,2025,REX,2259291000.0,2259291000.0,0.0,correcte,llm,automatique,RÉSULTAT OPERATIONNEL,96
+TGCC,2024,REX,913484000.0,913484000.0,0.0,correcte,llm,automatique,RÉSULTAT OPERATIONNEL,96
+TGCC,2025,RN,1161165000.0,1161165000.0,0.0,correcte,llm,automatique,Résultat Net,96
+TGCC,2024,RN,527281000.0,527281000.0,0.0,correcte,llm,automatique,Résultat Net,96
+TGCC,2025,CP,4883671000.0,4883671000.0,0.0,correcte,llm,automatique,TOTAL CAPITAUX PROPRES,96
+TGCC,2024,CP,1767552000.0,1767552000.0,0.0,correcte,llm,automatique,TOTAL CAPITAUX PROPRES,96
+TGCC,2025,TRESO,1925788000.0,1925788000.0,0.0,correcte,llm,automatique,TRÉSORERIE,96
+TGCC,2024,TRESO,621723000.0,621723000.0,0.0,correcte,llm,automatique,TRÉSORERIE,96
+TGCC,2025,TOTAL_ACTIF,15670237000.0,15670237000.0,0.0,correcte,llm,automatique,TOTAL ACTIF,96
+TGCC,2024,TOTAL_ACTIF,8653740000.0,8653740000.0,0.0,correcte,llm,automatique,TOTAL ACTIF,96
+TGCC,2025,TOTAL_PASSIF,15670237000.0,15670237000.0,0.0,correcte,llm,automatique,TOTAL PASSIF,96
+TGCC,2024,TOTAL_PASSIF,8653740000.0,8653740000.0,0.0,correcte,llm,automatique,TOTAL PASSIF,96
+Jet Contractors,2025,CA,3648773527.48,3648773527.48,0.0,correcte,llm,automatique,* Chiffres d'Affaires,61
+Jet Contractors,2024,CA,3117729584.6,3117729584.6,0.0,correcte,llm,automatique,* Chiffres d'Affaires,61
+Jet Contractors,2025,REX,435275252.15,435275252.15,0.0,correcte,llm,automatique,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2024,REX,301288423.96,301288423.96,0.0,correcte,llm,automatique,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2025,RN,224734728.04,224734728.04,0.0,correcte,llm,automatique,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2024,RN,133057746.77,133057746.77,0.0,correcte,llm,automatique,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2025,CP,1355341435.94,1355341435.94,0.0,correcte,llm,automatique,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2024,CP,1178918998.23,1178918998.23,0.0,correcte,llm,automatique,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2025,TRESO,567085386.59,567085386.59,0.0,correcte,llm,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2024,TRESO,109541619.63,109541619.63,0.0,correcte,llm,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2025,TOTAL_ACTIF,6007755866.9,567085386.59,0.9056077844783303,erronee,llm,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2024,TOTAL_ACTIF,4224142512.74,109541619.63,0.9740677263374465,erronee,llm,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2025,TOTAL_PASSIF,6007755866.9,6007755866.9,0.0,correcte,llm,automatique,TOTAL GENRAL ( I + II + III ):,61
+Jet Contractors,2024,TOTAL_PASSIF,4224142512.74,4224142512.74,0.0,correcte,llm,automatique,TOTAL GENRAL ( I + II + III ):,61
+SGTM,2025,CA,15165454000.0,15165454000.0,0.0,correcte,regles,apres_revue,Chiffre d'affaires,88
+SGTM,2024,CA,11098839000.0,11098839000.0,0.0,correcte,regles,apres_revue,Chiffre d'affaires,88
+SGTM,2025,REX,1951593000.0,1951593000.0,0.0,correcte,regles,apres_revue,Résultat d'exploitation,88
+SGTM,2024,REX,1411168000.0,1411168000.0,0.0,correcte,regles,apres_revue,Résultat d'exploitation,88
+SGTM,2025,RN,1341942000.0,1341942000.0,0.0,correcte,regles,apres_revue,174 Résultat net de l'ensemble consolidé,88
+SGTM,2024,RN,589658000.0,589658000.0,0.0,correcte,regles,apres_revue,174 Résultat net de l'ensemble consolidé,88
+SGTM,2025,CP,3550399000.0,3550399000.0,0.0,correcte,regles,apres_revue,Capitaux propres de l'ensemble consolidé,87
+SGTM,2024,CP,2617864000.0,2617864000.0,0.0,correcte,regles,apres_revue,Capitaux propres de l'ensemble consolidé,87
+SGTM,2025,TRESO,1898533000.0,1898533000.0,0.0,correcte,regles,apres_revue,Trésorerie - actif,87
+SGTM,2024,TRESO,809577000.0,809577000.0,0.0,correcte,regles,apres_revue,Trésorerie - actif,87
+SGTM,2025,TOTAL_ACTIF,16660408000.0,16660408000.0,0.0,correcte,regles,apres_revue,TOTAL ACTIF,87
+SGTM,2024,TOTAL_ACTIF,12447590000.0,12447590000.0,0.0,correcte,regles,apres_revue,TOTAL ACTIF,87
+SGTM,2025,TOTAL_PASSIF,16660408000.0,16660408000.0,0.0,correcte,regles,apres_revue,TOTAL PASSIF,87
+SGTM,2024,TOTAL_PASSIF,12447590000.0,12447590000.0,0.0,correcte,regles,apres_revue,TOTAL PASSIF,87
+TGCC,2025,CA,11931188000.0,11931188000.0,0.0,correcte,regles,apres_revue,Chiffre d'affaires,96
+TGCC,2024,CA,7596821000.0,7596821000.0,0.0,correcte,regles,apres_revue,Chiffre d'affaires,96
+TGCC,2025,REX,2259291000.0,2259291000.0,0.0,correcte,regles,apres_revue,RÉSULTAT OPERATIONNEL,96
+TGCC,2024,REX,913484000.0,913484000.0,0.0,correcte,regles,apres_revue,RÉSULTAT OPERATIONNEL,96
+TGCC,2025,RN,1161165000.0,1161165000.0,0.0,correcte,regles,apres_revue,Résultat Net,96
+TGCC,2024,RN,527281000.0,527281000.0,0.0,correcte,regles,apres_revue,Résultat Net,96
+TGCC,2025,CP,4883671000.0,4883671000.0,0.0,correcte,regles,apres_revue,TOTAL CAPITAUX PROPRES,96
+TGCC,2024,CP,1767552000.0,1767552000.0,0.0,correcte,regles,apres_revue,TOTAL CAPITAUX PROPRES,96
+TGCC,2025,TRESO,1925788000.0,1925788000.0,0.0,correcte,regles,apres_revue,Trésorerie,96
+TGCC,2024,TRESO,621723000.0,621723000.0,0.0,correcte,regles,apres_revue,Trésorerie,96
+TGCC,2025,TOTAL_ACTIF,15670237000.0,15670237000.0,0.0,correcte,regles,apres_revue,TOTAL ACTIF,96
+TGCC,2024,TOTAL_ACTIF,8653740000.0,8653740000.0,0.0,correcte,regles,apres_revue,TOTAL ACTIF,96
+TGCC,2025,TOTAL_PASSIF,15670237000.0,15670237000.0,0.0,correcte,regles,apres_revue,TOTAL PASSIF,96
+TGCC,2024,TOTAL_PASSIF,8653740000.0,8653740000.0,0.0,correcte,regles,apres_revue,TOTAL PASSIF,96
+Jet Contractors,2025,CA,3648773527.48,3648773527.48,0.0,correcte,regles,apres_revue,* Chiffres d'Affaires,61
+Jet Contractors,2024,CA,3117729584.6,3117729584.6,0.0,correcte,regles,apres_revue,* Chiffres d'Affaires,61
+Jet Contractors,2025,REX,435275252.15,435275252.15,0.0,correcte,regles,apres_revue,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2024,REX,301288423.96,301288423.96,0.0,correcte,regles,apres_revue,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2025,RN,224734728.04,224734728.04,0.0,correcte,regles,apres_revue,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2024,RN,133057746.77,133057746.77,0.0,correcte,regles,apres_revue,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2025,CP,1355341435.94,1355341435.94,0.0,correcte,regles,apres_revue,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2024,CP,1178918998.23,1178918998.23,0.0,correcte,regles,apres_revue,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2025,TRESO,567085386.59,567085386.59,0.0,correcte,regles,apres_revue,O TRESORERIE - ACTIF,60
+Jet Contractors,2024,TRESO,109541619.63,109541619.63,0.0,correcte,regles,apres_revue,O TRESORERIE - ACTIF,60
+Jet Contractors,2025,TOTAL_ACTIF,6007755866.9,6007755866.9,0.0,correcte,regles,apres_revue,TOTAL GENERAL ( I + II + III):,60
+Jet Contractors,2024,TOTAL_ACTIF,4224142512.74,4224142512.74,0.0,correcte,regles,apres_revue,TOTAL GENERAL ( I + II + III):,60
+Jet Contractors,2025,TOTAL_PASSIF,6007755866.9,6007755866.9,0.0,correcte,regles,apres_revue,TOTAL GENRAL ( I + II + III ):,61
+Jet Contractors,2024,TOTAL_PASSIF,4224142512.74,4224142512.74,0.0,correcte,regles,apres_revue,TOTAL GENRAL ( I + II + III ):,61
+SGTM,2025,CA,15165454000.0,15165454000.0,0.0,correcte,regles,automatique,Chiffre d'affaires,88
+SGTM,2024,CA,11098839000.0,11098839000.0,0.0,correcte,regles,automatique,Chiffre d'affaires,88
+SGTM,2025,REX,1951593000.0,1951593000.0,0.0,correcte,regles,automatique,Résultat d'exploitation,88
+SGTM,2024,REX,1411168000.0,1411168000.0,0.0,correcte,regles,automatique,Résultat d'exploitation,88
+SGTM,2025,RN,1341942000.0,1341942000.0,0.0,correcte,regles,automatique,174 Résultat net de l'ensemble consolidé,88
+SGTM,2024,RN,589658000.0,589658000.0,0.0,correcte,regles,automatique,174 Résultat net de l'ensemble consolidé,88
+SGTM,2025,CP,3550399000.0,3550399000.0,0.0,correcte,regles,automatique,Capitaux propres de l'ensemble consolidé,87
+SGTM,2024,CP,2617864000.0,2617864000.0,0.0,correcte,regles,automatique,Capitaux propres de l'ensemble consolidé,87
+SGTM,2025,TRESO,1898533000.0,1898533000.0,0.0,correcte,regles,automatique,Trésorerie - actif,87
+SGTM,2024,TRESO,809577000.0,809577000.0,0.0,correcte,regles,automatique,Trésorerie - actif,87
+SGTM,2025,TOTAL_ACTIF,16660408000.0,16660408000.0,0.0,correcte,regles,automatique,TOTAL ACTIF,87
+SGTM,2024,TOTAL_ACTIF,12447590000.0,12447590000.0,0.0,correcte,regles,automatique,TOTAL ACTIF,87
+SGTM,2025,TOTAL_PASSIF,16660408000.0,16660408000.0,0.0,correcte,regles,automatique,TOTAL PASSIF,87
+SGTM,2024,TOTAL_PASSIF,12447590000.0,12447590000.0,0.0,correcte,regles,automatique,TOTAL PASSIF,87
+TGCC,2025,CA,11931188000.0,11931188000.0,0.0,correcte,regles,automatique,Chiffre d'affaires,96
+TGCC,2024,CA,7596821000.0,7596821000.0,0.0,correcte,regles,automatique,Chiffre d'affaires,96
+TGCC,2025,REX,2259291000.0,2259291000.0,0.0,correcte,regles,automatique,RÉSULTAT OPERATIONNEL,96
+TGCC,2024,REX,913484000.0,913484000.0,0.0,correcte,regles,automatique,RÉSULTAT OPERATIONNEL,96
+TGCC,2025,RN,1161165000.0,1161165000.0,0.0,correcte,regles,automatique,Résultat Net,96
+TGCC,2024,RN,527281000.0,527281000.0,0.0,correcte,regles,automatique,Résultat Net,96
+TGCC,2025,CP,4883671000.0,4883671000.0,0.0,correcte,regles,automatique,TOTAL CAPITAUX PROPRES,96
+TGCC,2024,CP,1767552000.0,1767552000.0,0.0,correcte,regles,automatique,TOTAL CAPITAUX PROPRES,96
+TGCC,2025,TRESO,1925788000.0,1925788000.0,0.0,correcte,regles,automatique,Trésorerie,96
+TGCC,2024,TRESO,621723000.0,621723000.0,0.0,correcte,regles,automatique,Trésorerie,96
+TGCC,2025,TOTAL_ACTIF,15670237000.0,15670237000.0,0.0,correcte,regles,automatique,TOTAL ACTIF,96
+TGCC,2024,TOTAL_ACTIF,8653740000.0,8653740000.0,0.0,correcte,regles,automatique,TOTAL ACTIF,96
+TGCC,2025,TOTAL_PASSIF,15670237000.0,15670237000.0,0.0,correcte,regles,automatique,TOTAL PASSIF,96
+TGCC,2024,TOTAL_PASSIF,8653740000.0,8653740000.0,0.0,correcte,regles,automatique,TOTAL PASSIF,96
+Jet Contractors,2025,CA,3648773527.48,3648773527.48,0.0,correcte,regles,automatique,* Chiffres d'Affaires,61
+Jet Contractors,2024,CA,3117729584.6,3117729584.6,0.0,correcte,regles,automatique,* Chiffres d'Affaires,61
+Jet Contractors,2025,REX,435275252.15,435275252.15,0.0,correcte,regles,automatique,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2024,REX,301288423.96,301288423.96,0.0,correcte,regles,automatique,III RESULTAT D'EXPLOITATION III (I - II):,61
+Jet Contractors,2025,RN,224734728.04,224734728.04,0.0,correcte,regles,automatique,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2024,RN,133057746.77,133057746.77,0.0,correcte,regles,automatique,XVI RESULTAT NET (Total Produits - Total Charges),62
+Jet Contractors,2025,CP,1355341435.94,1355341435.94,0.0,correcte,regles,automatique,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2024,CP,1178918998.23,1178918998.23,0.0,correcte,regles,automatique,T TOTAL DES CAPITAUX PROPRES (A):,61
+Jet Contractors,2025,TRESO,567085386.59,567085386.59,0.0,correcte,regles,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2024,TRESO,109541619.63,109541619.63,0.0,correcte,regles,automatique,O TRESORERIE - ACTIF,60
+Jet Contractors,2025,TOTAL_ACTIF,6007755866.9,6007755866.9,0.0,correcte,regles,automatique,TOTAL GENERAL ( I + II + III):,60
+Jet Contractors,2024,TOTAL_ACTIF,4224142512.74,4224142512.74,0.0,correcte,regles,automatique,TOTAL GENERAL ( I + II + III):,60
+Jet Contractors,2025,TOTAL_PASSIF,6007755866.9,6007755866.9,0.0,correcte,regles,automatique,TOTAL GENRAL ( I + II + III ):,61
+Jet Contractors,2024,TOTAL_PASSIF,4224142512.74,4224142512.74,0.0,correcte,regles,automatique,TOTAL GENRAL ( I + II + III ):,61

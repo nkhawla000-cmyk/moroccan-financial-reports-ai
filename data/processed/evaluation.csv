@@ -1,0 +1,5 @@
+methode,etape,correctes,erronees,manquantes,total,taux_correct
+llm,apres_revue,42,0,0,42,1.0
+regles,apres_revue,42,0,0,42,1.0
+llm,automatique,40,2,0,42,0.952
+regles,automatique,42,0,0,42,1.0
